@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: Model Viewer
+## Notes: Search 3.3.5a 3D assets by name and preview them. /imv
+## Author: SultonMRP, Cursor Grok
+## Version: 1.1.0
+## OptionalDeps: WeakAuras, WeakAurasOptions, WeakAurasModelPaths, ModelPathLookup
+## DefaultState: enabled
+
+ItemModelViewer.lua
